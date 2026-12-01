@@ -1,0 +1,17 @@
+# 本地工作材料；不跨电脑同步
+local-private/
+# 凭据与环境文件
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+# 系统与编辑器临时内容
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.omc/
